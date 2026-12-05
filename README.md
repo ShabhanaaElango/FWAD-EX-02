@@ -29,7 +29,10 @@ Apply the migration files of the created app to the database
 STEP 8:
 Execute Django admin using localhost and create details for 10 entries
 
-PROGRAM
-OUTPUT
+PROGRAM:
+
+OUTPUT:
+
 RESULT
+
 Thus, the program for creating a Course Registration Database  using ORM has been executed successfully.
